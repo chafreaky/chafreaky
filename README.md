@@ -1,4 +1,4 @@
-Working on agent harnesses, small-model training on two DGX Sparks, SM120/SM121 CUDA kernels, and runtime internals.
+Trying to make popular open-source libraries faster. Also working on agent harnesses, small-model training on two DGX Sparks, and SM120/SM121 CUDA kernels.
 
 Recently:
 
